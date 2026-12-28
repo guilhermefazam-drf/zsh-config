@@ -1,0 +1,6 @@
+# Aliases pessoais. Copia para ~/.zsh_aliases, ou deixa o atalho-novo criar o ficheiro.
+# Formato (a categoria é necessária para o alias aparecer no help):
+#   alias nome='comando'  # @Categoria
+
+# alias gs='git status'  # @Git
+# alias ll='ls -lah'  # @Listagem

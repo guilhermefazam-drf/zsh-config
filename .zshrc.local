@@ -1,0 +1,10 @@
+# Configurações pessoais. Copia para ~/.zshrc.local e descomenta o que quiseres.
+# Carregado antes do Oh My Zsh.
+
+# export EDITOR='code --wait'
+# export VISUAL=$EDITOR
+
+# ZSH_THEME="robbyrussell"
+# plugins+=(docker)
+
+# path=("$HOME/bin" $path)
